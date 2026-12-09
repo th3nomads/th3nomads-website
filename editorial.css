@@ -1,0 +1,73 @@
+
+/* Warm editorial refresh: public pages only; preserve existing behavior. */
+:root{--paper:#F8F5EF;--ink:#292623;--linen:#E7DED2;--taupe:#B8A797;--champagne:#AA8B60;--gold:#80623F;--dark:#292623;--dark2:#37322D;--muted:#62584E;--line:#D5C9BB}
+body{background:var(--paper);color:var(--ink)}
+.site-header,.site-header.scrolled{background:#292623;color:#F8F5EF;box-shadow:none;border-bottom:1px solid #ffffff20}
+.nav-links{gap:clamp(10px,1.5vw,24px);letter-spacing:.08em}
+.nav-links a:hover{color:#E7D3B3}
+.nav-cta{border-color:#B8A797}
+.hero{--gold:#E7D3B3}
+.hero h1,.section h2{line-height:1.02;font-weight:500}
+.hero .button.gold{background:#F8F5EF;color:#292623}
+.hero .button.gold:hover{background:#E7DED2}
+.button{white-space:normal;text-align:center;line-height:1.4;border-radius:2px}
+.button.gold{background:#292623;color:#F8F5EF}
+.button.gold:hover{background:#51463C;color:#fff}
+.service-shortcuts{background:#E7DED2;color:#292623;border-bottom:1px solid #D5C9BB}
+.service-shortcuts span,.service-shortcuts a:hover{color:#725638}
+.service-shortcuts a{border-color:#AA8B60}
+.cursor-glow{display:none}
+.section{padding-block:clamp(54px,7vw,100px)}
+.section-heading{margin-bottom:clamp(24px,4vw,48px)}
+.eyebrow,.hero-kicker{white-space:normal}
+.gallery-card,.about-photo,.testimonial-card{border-radius:2px;box-shadow:none}
+.gallery-card:focus-within figcaption{opacity:1}
+.testimonials{background:#E7DED2}
+.testimonial-card,.testimonial-modal{background:#F8F5EF;color:#292623;border:1px solid #D5C9BB}
+.testimonial-copy blockquote,.testimonial-modal blockquote,.testimonial-modal-close{color:#292623}
+.testimonial-client,.testimonial-modal-client{border-color:#D5C9BB}
+.testimonial-client span,.testimonial-modal-client span{color:#62584E}
+.testimonial-read-more:hover,.testimonial-read-more:focus-visible{color:#292623;border-color:#292623}
+.dark-section:not(.video-showcase),.pricing,.contact{background:#F8F5EF;color:#292623}
+.about-copy p,.contact-copy>p,.dark-section:not(.video-showcase) .section-heading>p,.story-copy p{color:#62584E}
+#pricing .pricing-card,#pricing .pricing-card.featured{background:#FFFDF9;color:#292623;border:1px solid #D5C9BB;box-shadow:none}
+#pricing .pricing-card h3,#pricing .pricing-card h4,#pricing .pricing-card h4 strong,#pricing .pricing-card ul,#pricing .pricing-group-heading h3{color:#292623}
+#pricing .pricing-card>a{color:#725638}
+#pricing .pricing-card>.investment-thumbnail{background:#E7DED2!important}
+#pricing .pricing-tabs{border-color:#D5C9BB}
+#pricing .pricing-tabs button{color:#62584E;border-color:#D5C9BB}
+#pricing .pricing-tabs button.active{background:#292623;color:#fff;border-color:#292623}
+#pricing .pricing-tabs button:hover{color:#725638}
+#pricing .pricing-tabs button.active:hover{color:#fff}
+#pricing .pricing-details p,#pricing .pricing-details li{color:#62584E}
+#contact .inquiry-section,#contact .event-package-row,#contact .estimate-box{background:#FFFDF9;border-color:#D5C9BB}
+#contact .inquiry-section-heading h3,#contact .estimate-heading h3{color:#292623}
+#contact label,#contact legend,#contact .inquiry-section-heading p,#contact .optional,#contact .form-note,#contact .estimate-note,#contact .estimate-status,#contact .estimate-box small,#contact .additional-package-options>small{color:#62584E}
+#contact .inquiry-form input:not([type=checkbox]):not(.estimate-total-field),#contact .inquiry-form textarea,#contact .inquiry-form select{background-color:#FFFDF9;color:#292623;border:1px solid #B8A797;border-radius:3px;padding:12px;min-height:48px}
+#contact .inquiry-form select{padding-right:42px}
+#contact .inquiry-form select option,#contact .inquiry-form select optgroup{background:#FFFDF9;color:#292623}
+#contact .inquiry-form select:has(option:checked[value=""]){color:#62584E}
+#contact input[type=date],#contact input[type=time]{color-scheme:light}
+#contact input::-webkit-calendar-picker-indicator{filter:none}
+#contact .estimate-total-field{color:#292623!important;-webkit-text-fill-color:#292623!important}
+#contact #estimateBreakdown .estimate-row,#contact #estimateBreakdown span,#contact #estimateBreakdown strong{color:#292623;border-color:#D5C9BB}
+#contact .add-package-button{background:#E7DED2;color:#292623;border-color:#B8A797}
+#contact .event-package-row,#contact .additional-package-row{grid-template-columns:minmax(0,1fr);gap:14px}
+.inquiry-quote-modal{background:#F8F5EF;color:#292623;border-color:#B8A797}
+#inquiryQuoteNote,.inquiry-quote-label{color:#62584E}
+.inquiry-quote-packages{border-color:#D5C9BB}
+footer{background:#292623;color:#E7DED2}
+footer p{color:#F8F5EF}
+.editorial-intro{text-align:center;padding:clamp(48px,7vw,100px) 6vw;background:#F8F5EF}
+.editorial-intro h2,.editorial-cta h2{font:500 clamp(2.5rem,5vw,5rem)/1.02 var(--font-display);margin:12px 0 22px}
+.editorial-intro p:not(.eyebrow){max-width:650px;margin:0 auto 28px;line-height:1.75;color:#62584E}
+.editorial-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2vw,30px);max-width:1150px;margin:36px auto 0;text-align:left}
+.editorial-grid a{min-width:0}
+.editorial-grid img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.editorial-grid h3{font:500 clamp(1.35rem,2.5vw,2rem)/1.15 var(--font-display);margin:12px 0}
+.editorial-cta{padding:clamp(45px,6vw,80px) 6vw;text-align:center;background:#E7DED2}
+.editorial-cta .button{margin:5px}
+:focus-visible{outline:2px solid #80623F;outline-offset:4px}
+@media(max-width:1000px){.nav-links{background:#292623;gap:12px}.site-header{padding-block:10px}}
+@media(max-width:700px){.hero{background:#F8F5EF!important}.hero .hero-content{color:#292623;--gold:#80623F}.hero .hero-copy,.hero .hero-kicker{color:#62584E}.hero .button.gold{background:#292623;color:#fff}.hero .button.ghost{color:#292623;border-color:#80623F}.hero .hero-image{margin-top:82px;min-height:260px;height:48svh}.hero h1{font-size:clamp(2.7rem,11vw,4.2rem)!important}.editorial-grid{grid-template-columns:1fr;max-width:420px}.editorial-grid img{aspect-ratio:5/4}.section h2{overflow-wrap:anywhere}.brand-mantra>span,.brand-mantra>em{white-space:normal!important}.intro-copy h2{white-space:normal}}
+@media(prefers-reduced-motion:reduce){.hero-image{animation:none}.reveal,.gallery-card img,.button{transition:none}html{scroll-behavior:auto}}
