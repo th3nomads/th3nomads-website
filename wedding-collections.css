@@ -1,0 +1,41 @@
+/* Wedding collections: scoped to the existing warm editorial design. */
+#wedding-collections{scroll-margin-top:120px;margin-top:clamp(48px,7vw,96px);padding-top:clamp(32px,5vw,64px);border-top:1px solid var(--line);color:var(--ink)}
+.wedding-intro{max-width:760px;margin:0 auto 36px;text-align:center}
+.wedding-intro h3{font:500 clamp(2.5rem,5vw,4rem)/1.08 var(--font-display);margin:10px 0 16px}
+.wedding-intro p:not(.eyebrow){font-size:1rem;color:var(--muted);line-height:1.7;margin:0}
+.wedding-group-title,.wedding-enhancements h4{font:500 clamp(1.8rem,3vw,2.35rem)/1.15 var(--font-display);margin:0 0 20px}
+.wedding-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,24px);align-items:stretch}
+.wedding-collection{background:#FFFDF9;border:1px solid var(--line);display:flex;flex-direction:column;min-width:0;overflow:hidden}
+.wedding-collection.wedding-featured{border:1px solid var(--gold)}
+.wedding-collection>img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+.wedding-card-body{padding:clamp(18px,2.5vw,32px);display:flex;flex-direction:column;flex:1;align-items:flex-start;gap:10px}
+.wedding-card-body h4,.wedding-micro h4{font:500 clamp(1.75rem,2.6vw,2.5rem)/1.1 var(--font-display);margin:0;color:var(--ink)}
+.wedding-recommended{font-size:.875rem;letter-spacing:.07em;text-transform:uppercase;color:var(--gold);font-weight:700;margin:0}
+.wedding-price{font-size:1rem;line-height:1.2;margin:0;color:var(--muted)}
+.wedding-price span{display:block;margin-bottom:4px}
+.wedding-price strong{font:500 clamp(2rem,3vw,2.7rem)/1.1 var(--font-display);color:var(--ink)}
+.wedding-hours{font-weight:700;color:var(--ink);font-size:1rem;line-height:1.4;margin:0}
+.wedding-description,.wedding-micro p:not(.wedding-price){font-size:1rem;line-height:1.55;color:var(--muted);margin:0}
+.wedding-card-body ul{margin:4px 0 14px;padding:0 0 0 1.25em;line-height:1.65;color:var(--ink);font-size:1rem}
+.wedding-card-body li+li{margin-top:5px}
+.wedding-select.button.outline{display:block;min-height:48px;white-space:normal;overflow-wrap:break-word;width:100%;padding:13px 12px;border:1px solid var(--gold);color:var(--ink);background:transparent;font-size:.875rem;line-height:1.45;text-align:center;letter-spacing:.04em;text-decoration:none;margin-top:auto}
+.wedding-select.button.outline:hover,.wedding-select.button.outline:focus-visible{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.wedding-micro{background:var(--linen);border:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,.65fr) minmax(0,1fr);align-items:center;gap:24px;margin:24px 0 clamp(48px,7vw,80px);padding:clamp(18px,3vw,30px)}
+.wedding-micro h4{margin-bottom:7px}
+.wedding-micro .wedding-select{margin:0}
+.wedding-film-intro{margin-top:0}
+.wedding-enhancements{margin:clamp(36px,5vw,64px) auto 16px;max-width:900px;background:#FFFDF9;border:1px solid var(--line);padding:clamp(20px,3vw,36px)}
+.wedding-enhancements dl{margin:0 0 24px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px}
+.wedding-enhancements dl div{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:1rem;line-height:1.4}
+.wedding-enhancements dt{min-width:0;overflow-wrap:anywhere}
+.wedding-enhancements dd{margin:0;white-space:nowrap;font-weight:700;color:var(--ink)}
+.wedding-enhancements p{font-size:1rem;line-height:1.6;color:var(--muted)}
+.wedding-enhancements a{color:var(--gold);text-decoration:underline}
+.wedding-enhancements .wedding-rate-note{font-size:.875rem;margin:10px 0 0}
+.wedding-estimate[hidden]{display:none!important}
+.wedding-estimate{margin-top:16px;padding:16px;border:1px solid var(--line);background:var(--paper)}
+.wedding-estimate-summary{display:flex;flex-direction:column;gap:5px;margin-top:16px;color:var(--ink)}
+.wedding-estimate-summary span{font-size:.875rem;color:var(--muted)}
+.wedding-estimate-summary strong{font:500 2rem/1.15 var(--font-display)}
+.wedding-estimate-summary p{font-size:.9rem;color:var(--muted);line-height:1.5;margin:0}
+@media(max-width:860px){.wedding-grid{grid-template-columns:minmax(0,1fr);max-width:560px;margin:0 auto}.wedding-micro{grid-template-columns:minmax(0,1fr);max-width:560px;margin-left:auto;margin-right:auto;gap:16px}.wedding-enhancements dl{grid-template-columns:minmax(0,1fr)}}
