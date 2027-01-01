@@ -20,7 +20,7 @@
   "Signature — up to 8 hours": {
     "hours": 8,
     "prices": {
-      "Photography only": 1650,
+      "Photography only": 1250,
       "Photography + Videography package": 2950
     },
     "wedding": true
@@ -28,7 +28,7 @@
   "Legacy — up to 12 hours": {
     "hours": 12,
     "prices": {
-      "Photography only": 2950,
+      "Photography only": 2500,
       "Photography + Videography package": 4950
     },
     "wedding": true
